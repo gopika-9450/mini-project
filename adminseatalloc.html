@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seat Allocation - Admin</title>
+    <link rel="stylesheet" href="adminseatalloc.css">
+</head>
+<body>
+    <div class="seat-allocation-container">
+        <h2>Seat Allocation</h2>
+
+        <!-- Seat Allocation Form -->
+        <form class="seat-form">
+            <div class="input-group">
+                <label for="student">Select Student</label>
+                <select id="student" name="student" required>
+                    <option value="">-- Choose Student --</option>
+                    <option value="John Doe">John Doe - 123456</option>
+                    <option value="Jane Smith">Jane Smith - 654321</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="hall">Select Exam Hall</label>
+                <select id="hall" name="hall" required>
+                    <option value="">-- Choose Exam Hall --</option>
+                    <option value="Hall A">Hall A</option>
+                    <option value="Hall B">Hall B</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="seat">Seat Number</label>
+                <input type="number" id="seat" name="seat" placeholder="Enter Seat Number" required>
+            </div>
+
+            <button type="submit" class="form-btn">Allocate Seat</button>
+        </form>
+
+        <!-- Allocated Seats Table -->
+        <h3>Allocated Seats</h3>
+        <table class="seat-table">
+            <thead>
+                <tr>
+                    <th>Student Name</th>
+                    <th>Registration No.</th>
+                    <th>Exam Hall</th>
+                    <th>Seat No.</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>John Doe</td>
+                    <td>123456</td>
+                    <td>Hall A</td>
+                    <td>15</td>
+                </tr>
+                <tr>
+                    <td>Jane Smith</td>
+                    <td>654321</td>
+                    <td>Hall B</td>
+                    <td>22</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="admindash.html" class="back-btn">Back to Dashboard</a>
+    </div>
+</body>
+</html>

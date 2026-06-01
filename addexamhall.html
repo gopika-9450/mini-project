@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Exam Hall</title>
+    <link rel="stylesheet" href="addexamhall.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2 style="color: wheat;">Add Exam Hall</h2>
+        <form action="admindash.html" method="POST">
+            <div class="input-group">
+                <label for="hall_name">Hall Name</label>
+                <input type="text" id="hall_name" name="hall_name" placeholder="Enter hall name" required>
+            </div>
+            <div class="input-group">
+                <label for="hall_id">Hall ID</label>
+                <input type="text" id="hall_id" name="hall_id" placeholder="Enter hall ID" required>
+            </div>
+            <div class="input-group">
+                <label for="capacity">Capacity</label>
+                <input type="number" id="capacity" name="capacity" placeholder="Enter capacity" required>
+            </div>
+            <div class="input-group">
+                <label for="floor">Floor</label>
+                <input type="text" id="floor" name="floor" placeholder="Enter floor" required>
+            </div>
+            <button type="submit" class="form-btn">Add Hall</button>
+            <a href="admindash.html" class="back-btn">Back to Dashboard</a>
+        </form>
+    </div>
+</body>
+</html>

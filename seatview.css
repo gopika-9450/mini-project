@@ -1,0 +1,97 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+nav .logout-btn {
+    text-decoration: none;
+    background: #ff4b5c;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav .logout-btn:hover {
+    background: #e03e4f;
+    transform: scale(1.05);
+}
+
+/* Seat Container */
+.seat-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+}
+
+/* Seat Card */
+.seat-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    width: 350px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.seat-card h2 span {
+    color: #ffd700;
+}
+
+.seat-card p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* Print Button */
+.print-btn {
+    background: #00c853;
+    padding: 10px 15px;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.print-btn:hover {
+    background: #00a246;
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding: 10px;
+    font-size: 14px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Animations */
+/*@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}*/
